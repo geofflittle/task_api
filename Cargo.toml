@@ -1,0 +1,13 @@
+[package]
+name = "task_api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.98"
+axum = "0.8.4"
+dotenvy = "0.15.7"
+serde = "1.0.219"
+taskchampion = "2.0.3"
+tokio = "1.47.1"
+uuid = "1.17.0"
